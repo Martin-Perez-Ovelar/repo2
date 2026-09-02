@@ -40,6 +40,12 @@ h1 {
   height: 75px;
 }
 
+h2{
+  text-align: center;
+  padding: 20px;
+}
+
+
 .logo {
   width: 200px;
 }
@@ -53,8 +59,69 @@ h1 {
 .card {
   width: 320px;
   border: 1px solid #ccc;
+  padding: 30px;
+  background-color: bisque;
 }
 
 .card-content {
-  padding: 10px;
+  text-align: center;
+
+}
+
+.categorias {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  
+
+}
+
+.card-categorias{
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: chocolate;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  gap: 40px;
+}
+
+.container {
+  display: flex;
+  justify-content: space-around;
+  gap: 30px;
+  width: 90%;
+  margin: 0 auto;
+}
+
+.articulos {
+  border: solid 1px ghostwhite;
+  border-radius: 20px;
+  width: 320px;
+  padding: 30px;
+  text-align: center;
+  background-color: rgb(255 247 252);
+}
+
+.beneficios-fondo {
+  background-color: rgb(230 230 230);
+}
+.beneficios-lista {
+  display: flex;
+  justify-content: space-between;
+  width: 90%;
+  margin: 0 auto;
+  height: 200px;
+  align-items: center;
+  margin-top: 110px;
+}
+
+.beneficios-item {
+  display: flex;
+  gap: 10px;
+  padding: 30px;
 }
